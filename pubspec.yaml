@@ -1,0 +1,46 @@
+# ============================================================
+# FILE: pubspec.yaml
+# FUNGSI: File konfigurasi proyek Flutter.
+#         Berisi nama proyek, versi Flutter yang dibutuhkan,
+#         dan daftar package/library yang digunakan.
+#         Sesuai penjelasan di Pertemuan 4 modul.
+# ============================================================
+
+name: furever           # Nama proyek (harus huruf kecil, tanpa spasi)
+description: "Aplikasi adopsi hewan peliharaan - Tugas Mobile Programming I BSI 2025"
+publish_to: 'none'      # Tidak dipublikasikan ke pub.dev
+version: 1.0.0+1        # Versi aplikasi (1.0.0) + versi build (1)
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Versi Dart yang dibutuhkan
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0  # Alat pengecekan kualitas kode
+
+flutter:
+  uses-material-design: true  # Mengaktifkan Material Design icons & fonts
+  # Catatan: Tidak ada aset lokal karena foto menggunakan URL dari internet
+
+  assets:
+    - assets/img/Logo_FurEver_White.png
+    - assets/img/Logo_FurEver_Center.png
+    - assets/img/1.jpg
+    - assets/img/Logo_FurEver.png
+    - assets/img/2.png
+    - assets/img/3.png
+    - assets/img/4.png
+    - assets/img/bca.png
+    - assets/img/bni.png
+    - assets/img/bri.png
+    - assets/img/mandiri.png
+    - assets/img/bsi.png
+    - assets/img/cimb.png
